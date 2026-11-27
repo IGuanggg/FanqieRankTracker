@@ -1,240 +1,240 @@
 {
-  "date": "2026-11-26",
-  "prev_date": "2026-11-25",
+  "date": "2026-11-27",
+  "prev_date": "2026-11-26",
   "kpis": {
     "book_count": 360,
-    "new_count": 25,
-    "dropped_count": 25,
-    "reads_growth_total": 365206.0,
+    "new_count": 27,
+    "dropped_count": 27,
+    "reads_growth_total": 336152.0,
     "top_growth_book": {
       "title": "穿成强取豪夺哑巴男主的作精女友",
       "category": "豪门总裁",
-      "growth_text": "+5.9万",
-      "reads_change": 59000.0
+      "growth_text": "+7.1万",
+      "reads_change": 71000.0
     },
     "hottest_category": {
       "name": "豪门总裁",
-      "reads_growth_total": 121000.0
+      "reads_growth_total": 138000.0
     }
   },
   "dark_horses": [
     {
+      "title": "被阴湿变态视奸一年后，我摆烂了",
+      "author": "八宝粥不要红枣",
+      "category": "青春甜宠",
+      "rank": 8,
+      "reads": "6.6万",
+      "reads_value": 66000.0,
+      "reads_change": 32000.0,
+      "reads_change_text": "+3.2万",
+      "url": "https://fanqienovel.com/page/7554384077193743385",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o221e95aec88c95b7c970dc77735f145d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367522&x-signature=VMgvxj863SHubn8JvVTfuClk9U0%3D"
+    },
+    {
       "title": "毕业第一年，怀了千亿大佬的崽",
       "author": "序连",
       "category": "豪门总裁",
-      "rank": 12,
-      "reads": "11.1万",
-      "reads_value": 111000.0,
-      "reads_change": 30000.0,
-      "reads_change_text": "+3.0万",
+      "rank": 9,
+      "reads": "13.5万",
+      "reads_value": 135000.0,
+      "reads_change": 24000.0,
+      "reads_change_text": "+2.4万",
       "url": "https://fanqienovel.com/page/7706157431046294553",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc4e4807379fe60eb73b4f1d7b40e8eba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281429&x-signature=okPSP22vyTve2QtQPRdcTheu%2BM8%3D"
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc4e4807379fe60eb73b4f1d7b40e8eba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367569&x-signature=7oaWSp9nAQVI7jtlksxbCicn3lo%3D"
+    },
+    {
+      "title": "欲囚玫瑰",
+      "author": "霍嘉也",
+      "category": "豪门总裁",
+      "rank": 12,
+      "reads": "10.6万",
+      "reads_value": 106000.0,
+      "reads_change": 14000.0,
+      "reads_change_text": "+1.4万",
+      "url": "https://fanqienovel.com/page/7691620361460272190",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o11bf147ab0c74e68dc9d108c4c184678~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367572&x-signature=VXM%2FpbStEwgfKgDs4BN%2BNMA7udQ%3D"
+    },
+    {
+      "title": "被修仙界天道踹到国运求生后",
+      "author": "多多妹来了",
+      "category": "现言脑洞",
+      "rank": 8,
+      "reads": "10.9万",
+      "reads_value": 109000.0,
+      "reads_change": 13000.0,
+      "reads_change_text": "+1.3万",
+      "url": "https://fanqienovel.com/page/7676328002799553598",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o87550984dce238dd629a09ffeba214ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367464&x-signature=imxUOnO5vMU0AiD7pZz2wIZoaCI%3D"
     },
     {
       "title": "末世胎穿年代独生女，我是王继宗",
       "author": "三采",
       "category": "年代",
-      "rank": 8,
-      "reads": "7.6万",
-      "reads_value": 76000.0,
-      "reads_change": 18000.0,
-      "reads_change_text": "+1.8万",
+      "rank": 6,
+      "reads": "8.8万",
+      "reads_value": 88000.0,
+      "reads_change": 12000.0,
+      "reads_change_text": "+1.2万",
       "url": "https://fanqienovel.com/page/7698242928845523992",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa97767b3f8041a740e98cb6278e1f869~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281309&x-signature=0cH2fv7noTqezKsUr51D5kW3X3o%3D"
-    },
-    {
-      "title": "神雕：穿成穆念慈，改写杨过命运",
-      "author": "柳檀",
-      "category": "女频衍生",
-      "rank": 8,
-      "reads": "5.4万",
-      "reads_value": 54000.0,
-      "reads_change": 15000.0,
-      "reads_change_text": "+1.5万",
-      "url": "https://fanqienovel.com/page/7692486439350586430",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc2652c1ba9d7baafa0205e8a389a5167~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281274&x-signature=MmR9npJPMOVAQ4o9jTNwmvhQUUk%3D"
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa97767b3f8041a740e98cb6278e1f869~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367453&x-signature=nIP3l1jxx%2Bv0l%2BSv7ErFbUVqrpU%3D"
     },
     {
       "title": "在贵族学院当万人迷路人甲",
       "author": "麻辣烫加",
       "category": "青春甜宠",
       "rank": 6,
-      "reads": "7.3万",
-      "reads_value": 73000.0,
-      "reads_change": 15000.0,
-      "reads_change_text": "+1.5万",
+      "reads": "8.5万",
+      "reads_value": 85000.0,
+      "reads_change": 12000.0,
+      "reads_change_text": "+1.2万",
       "url": "https://fanqienovel.com/page/7639570578654891070",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa97c1606770df1ef3e2ae3251a90d091~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281379&x-signature=%2BhbRJbTtnCRSP5RxwrtpJQ9FTYc%3D"
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa97c1606770df1ef3e2ae3251a90d091~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367522&x-signature=f1A3bX6xsn01dtkRsv8GerD8f0g%3D"
     },
     {
-      "title": "快穿：顶美汉子茶抢走所有男主们",
-      "author": "噙蛇蛇",
-      "category": "快穿",
+      "title": "少爷自重！我只是个乡下老实女人",
+      "author": "小兔织月",
+      "category": "豪门总裁",
+      "rank": 10,
+      "reads": "12.8万",
+      "reads_value": 128000.0,
+      "reads_change": 12000.0,
+      "reads_change_text": "+1.2万",
+      "url": "https://fanqienovel.com/page/7679244614087232574",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8dd2dcf9198de4998e989391c19baf38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367569&x-signature=ybO7STO%2FpeEupvN%2BZA%2FrmJ010jU%3D"
+    },
+    {
+      "title": "什么诡异？那是我柔弱可欺的家人",
+      "author": "枝南棠",
+      "category": "悬疑脑洞",
       "rank": 6,
-      "reads": "10.8万",
-      "reads_value": 108000.0,
-      "reads_change": 12000.0,
-      "reads_change_text": "+1.2万",
-      "url": "https://fanqienovel.com/page/7698135644442217496",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3638b671ad143ffd83a5f57f9807b5c3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281367&x-signature=Wr1Ml13wGJJAS9rx3QWt68bWEko%3D"
-    },
-    {
-      "title": "帮闺蜜勾引渣男老公，却睡错大佬",
-      "author": "火火要上树",
-      "category": "豪门总裁",
-      "rank": 7,
-      "reads": "16.7万",
-      "reads_value": 167000.0,
-      "reads_change": 12000.0,
-      "reads_change_text": "+1.2万",
-      "url": "https://fanqienovel.com/page/7652360724823428158",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0e225a3cddcf38cc44d28a35c1404c3a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281425&x-signature=Uxd8a3Hxaspr4HGD2LKytI2vqVw%3D"
-    },
-    {
-      "title": "快穿之背景板万人迷被一见钟情了",
-      "author": "酷拽奥特曼家属",
-      "category": "快穿",
-      "rank": 14,
-      "reads": "6.2万",
-      "reads_value": 62000.0,
+      "reads": "3.8万",
+      "reads_value": 38000.0,
       "reads_change": 11000.0,
       "reads_change_text": "+1.1万",
-      "url": "https://fanqienovel.com/page/7686439319627631641",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o39286a2eca7eb410ae4a055dea56db29~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281371&x-signature=eBE1RayoR14hhfcT6pKsYI%2BPeeo%3D"
-    },
-    {
-      "title": "欲囚玫瑰",
-      "author": "霍嘉也",
-      "category": "豪门总裁",
-      "rank": 17,
-      "reads": "9.2万",
-      "reads_value": 92000.0,
-      "reads_change": 11000.0,
-      "reads_change_text": "+1.1万",
-      "url": "https://fanqienovel.com/page/7691620361460272190",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o11bf147ab0c74e68dc9d108c4c184678~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281429&x-signature=wVLhdBpAIB3UvgIiRiyJ4Y6DRes%3D"
+      "url": "https://fanqienovel.com/page/7682314120841923609",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5b95828fd3c231652dc8ff05cf61f897~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367488&x-signature=wWzHczileZ829KzUTriRR%2BAsFS8%3D"
     }
   ],
   "new_entries": [
     {
-      "title": "萌萌小鸡向导，哨兵排排站",
-      "author": "木厄",
-      "category": "现言脑洞",
+      "title": "老实女被大十二岁爹系总裁缠上了",
+      "author": "乔乔爱桥",
+      "category": "豪门总裁",
       "rank": 19,
-      "reads": "7.5万",
-      "reads_value": 75000.0,
+      "reads": "8.6万",
+      "reads_value": 86000.0,
       "reads_change": 0,
       "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7700591533354912793",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o798b945656ca9fb1ce9729b36a3bb7c3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281324&x-signature=NSyGzhJyAufS%2FbKWckG%2Bjntq6zQ%3D"
+      "url": "https://fanqienovel.com/page/7696043548860222526",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o652e7c3bb876203d17bec4d673429611~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367572&x-signature=DCQL8xVC9ETAOSelrAueUt%2Ffx3c%3D"
     },
     {
-      "title": "开局大逃杀，但我只会算命啊",
-      "author": "树上的咸鱼饼干",
-      "category": "现言脑洞",
-      "rank": 20,
-      "reads": "7.1万",
-      "reads_value": 71000.0,
+      "title": "开局拍卖，被四个哨兵强制契约了",
+      "author": "钓罢归来",
+      "category": "科幻末世",
+      "rank": 2,
+      "reads": "6.4万",
+      "reads_value": 64000.0,
       "reads_change": 0,
       "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7677260875014622232",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0e958aaa7773ac4381fe3d5e51b88122~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281324&x-signature=xh99D%2Fhga47bY1svRXs6xcH2964%3D"
+      "url": "https://fanqienovel.com/page/7694695984734948377",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6ccf0aa9cd63b34c98bc6772ce9b6f98~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367395&x-signature=N%2FGQLY7qCXdrq1kp5zDdH8K6XUY%3D"
     },
     {
-      "title": "快穿：我成了寿终正寝部唯一员工",
-      "author": "额额额666",
+      "title": "炮灰绿茶美人，钓疯各路男主",
+      "author": "布鲁布鲁巴拉",
       "category": "快穿",
       "rank": 15,
-      "reads": "5.8万",
-      "reads_value": 58000.0,
+      "reads": "6.4万",
+      "reads_value": 64000.0,
       "reads_change": 0,
       "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7703021571924839486",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0b9e0eaffe4ecd0fd9f197754d3f1853~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281371&x-signature=TYLoFsGtOyyYEUwkbjobYPb00Pk%3D"
+      "url": "https://fanqienovel.com/page/7693892805688577086",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6665c80ce45b9366652251bb0a4bea89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367514&x-signature=9k0CpjW5NVtMH6%2BbpzAo1KYBx0k%3D"
     },
     {
-      "title": "穿越六零，小知青被大叔狠狠宠爱",
-      "author": "热爱自己的",
+      "title": "高冷学神被甩后，彻底变阴湿男了",
+      "author": "班长思露",
+      "category": "青春甜宠",
+      "rank": 11,
+      "reads": "6.2万",
+      "reads_value": 62000.0,
+      "reads_change": 0,
+      "reads_change_text": "",
+      "url": "https://fanqienovel.com/page/7684503972907863065",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa457147c52b1816325014f96fc05c4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367526&x-signature=VA0aO9CkTK%2Fqu8LP9lDYQy2xYU4%3D"
+    },
+    {
+      "title": "年代甜宠：养鱼翻车，他被我气疯",
+      "author": "咸鱼跳高",
       "category": "年代",
-      "rank": 19,
-      "reads": "5.3万",
-      "reads_value": 53000.0,
+      "rank": 17,
+      "reads": "5.4万",
+      "reads_value": 54000.0,
       "reads_change": 0,
       "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7670369071195491352",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaf55f6675ae747e70778d57acc651cad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281313&x-signature=mGb5RogxHrERViZohNYkBNAS%2BZo%3D"
+      "url": "https://fanqienovel.com/page/7570171524057943065",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o184351e24af1c9cbd7cc540a9320d1dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367456&x-signature=ah7up9MimGZlcTlos7y8X%2BUAUko%3D"
     },
     {
-      "title": "要疯了，大佬怎么都来抢我当孙媳",
-      "author": "咸鱼小十三",
-      "category": "年代",
-      "rank": 20,
-      "reads": "5.3万",
-      "reads_value": 53000.0,
-      "reads_change": 0,
-      "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7703962037281377304",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o53ba5269e57b6c49cc2e8683ad3cdaf0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281313&x-signature=nVqoNf4CbAZGkVfeLbENgNVGeBU%3D"
-    },
-    {
-      "title": "快穿：开局爬床丫鬟？男主上钩了",
-      "author": "姜空空",
+      "title": "快穿：恶女训狗，你男友是我的了",
+      "author": "鸾歌",
       "category": "快穿",
-      "rank": 18,
+      "rank": 19,
+      "reads": "5.4万",
+      "reads_value": 54000.0,
+      "reads_change": 0,
+      "reads_change_text": "",
+      "url": "https://fanqienovel.com/page/7664233687390637118",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oad024466490c5aea3862ed538f805a1b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367514&x-signature=GwfXibPVLMAiI2xOB7CWOBK8Xz4%3D"
+    },
+    {
+      "title": "漂亮老婆不乖就该锁起来！锁起来",
+      "author": "姝尾",
+      "category": "快穿",
+      "rank": 20,
       "reads": "5.2万",
       "reads_value": 52000.0,
       "reads_change": 0,
       "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7671828803684944920",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o51e6303f864510ac1043f0d99d389247~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281371&x-signature=nXUJYv2APOqzLO5byGAI1EKvYNY%3D"
+      "url": "https://fanqienovel.com/page/7678296726804892734",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oeb2d3849d20ee2e0f72d9c4730c48668~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367514&x-signature=V8duoJTzZ%2Fp8fS0wO3svIFq4tUo%3D"
     },
     {
-      "title": "末世菟丝花，大小姐又被疯狂觊觎",
-      "author": "许寄身",
-      "category": "科幻末世",
-      "rank": 5,
-      "reads": "4.8万",
-      "reads_value": 48000.0,
-      "reads_change": 0,
-      "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7696469337313381401",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o18d343060140aa5266eef130bf161972~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281251&x-signature=jJ6GIJnN51IuRJMV29GOO5v5FaI%3D"
-    },
-    {
-      "title": "王妃通鬼神",
-      "author": "随无待",
-      "category": "古言脑洞",
-      "rank": 13,
-      "reads": "4.5万",
-      "reads_value": 45000.0,
-      "reads_change": 0,
-      "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7691639389457222718",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc45b878de7ff8ec639f5f95ce93f065e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281359&x-signature=V4aZkTOMxP4Ks%2B3iMxgU0dMWrdk%3D"
-    },
-    {
-      "title": "红楼开局黛玉进王府，娇养成皇后",
-      "author": "山与星河",
-      "category": "女频衍生",
-      "rank": 17,
-      "reads": "3.6万",
-      "reads_value": 36000.0,
-      "reads_change": 0,
-      "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7622188689359113241",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb873b30ce2fcf158f64ceb393431b10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281278&x-signature=dn3JS%2ByKvLDyk%2FBosZgxzm3hcX0%3D"
-    },
-    {
-      "title": "快穿，另走一程",
-      "author": "只爱番茄",
-      "category": "女频衍生",
+      "title": "沈家捡的小闺女，指哪哪发财",
+      "author": "川棱子",
+      "category": "年代",
       "rank": 18,
-      "reads": "3.5万",
-      "reads_value": 35000.0,
+      "reads": "5万",
+      "reads_value": 50000.0,
       "reads_change": 0,
       "reads_change_text": "",
-      "url": "https://fanqienovel.com/page/7694482124644027416",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2629b7f6d9752b59578fa55aa72b8015~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281278&x-signature=s0ANNaVMeW1CLYqqBvUiqFyQNlk%3D"
+      "url": "https://fanqienovel.com/page/7703390897005661208",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob0500998f82efa5d2ed38565b987d3a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367456&x-signature=bB5W%2FrqxTRpaGXhSRQ%2Fjb0zpvPM%3D"
+    },
+    {
+      "title": "穿越年代对照组：被反派掐脖亲",
+      "author": "只想暴富鸭",
+      "category": "年代",
+      "rank": 19,
+      "reads": "5万",
+      "reads_value": 50000.0,
+      "reads_change": 0,
+      "reads_change_text": "",
+      "url": "https://fanqienovel.com/page/7673386209107790873",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o37797fa70e35ace02fec5601062b3de9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367456&x-signature=e6bYd7p8kNtNHMjevQ%2BqjHX8Ixw%3D"
+    },
+    {
+      "title": "救命！疯批九千岁龙床上哄我生崽",
+      "author": "果子绛",
+      "category": "宫斗宅斗",
+      "rank": 13,
+      "reads": "5万",
+      "reads_value": 50000.0,
+      "reads_change": 0,
+      "reads_change_text": "",
+      "url": "https://fanqienovel.com/page/7701546404958702617",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob71eb194b69595eaece0e1a103265cc4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367480&x-signature=n6jo0rV8ZXBSyv8D98V8ozJbIww%3D"
     }
   ],
   "reads_growth_top": [
@@ -243,120 +243,120 @@
       "author": "叶不鸿",
       "category": "豪门总裁",
       "rank": 1,
-      "reads": "87.9万",
-      "reads_value": 879000.0,
-      "reads_change": 59000.0,
-      "reads_change_text": "+5.9万",
+      "reads": "95万",
+      "reads_value": 950000.0,
+      "reads_change": 71000.0,
+      "reads_change_text": "+7.1万",
       "url": "https://fanqienovel.com/page/7678746037451770905",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o936027128123608eddcc428442f67ad0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281425&x-signature=MTZQHR36YIH8%2Bmdz8cdEbrjFCdY%3D"
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o936027128123608eddcc428442f67ad0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367569&x-signature=N8QsKxMGX2WZnBOzJpDuWVZYf%2B4%3D"
+    },
+    {
+      "title": "被阴湿变态视奸一年后，我摆烂了",
+      "author": "八宝粥不要红枣",
+      "category": "青春甜宠",
+      "rank": 8,
+      "reads": "6.6万",
+      "reads_value": 66000.0,
+      "reads_change": 32000.0,
+      "reads_change_text": "+3.2万",
+      "url": "https://fanqienovel.com/page/7554384077193743385",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o221e95aec88c95b7c970dc77735f145d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367522&x-signature=VMgvxj863SHubn8JvVTfuClk9U0%3D"
     },
     {
       "title": "娇妻十九岁，禁欲老公上瘾了",
       "author": "我是香蕉吥呐呐",
       "category": "豪门总裁",
       "rank": 2,
-      "reads": "27.2万",
-      "reads_value": 272000.0,
-      "reads_change": 34000.0,
-      "reads_change_text": "+3.4万",
+      "reads": "30.2万",
+      "reads_value": 302000.0,
+      "reads_change": 30000.0,
+      "reads_change_text": "+3.0万",
       "url": "https://fanqienovel.com/page/7701551539520801816",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0b26ac12bf5698f26e2effb9e9ee52a9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281425&x-signature=AcczvuaSxNBOmIw501bhZdzR%2Fa4%3D"
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0b26ac12bf5698f26e2effb9e9ee52a9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367569&x-signature=FFXF25VlUDB9YkYlZgt1FCf%2Bt7A%3D"
     },
     {
       "title": "毕业第一年，怀了千亿大佬的崽",
       "author": "序连",
       "category": "豪门总裁",
-      "rank": 12,
-      "reads": "11.1万",
-      "reads_value": 111000.0,
-      "reads_change": 30000.0,
-      "reads_change_text": "+3.0万",
+      "rank": 9,
+      "reads": "13.5万",
+      "reads_value": 135000.0,
+      "reads_change": 24000.0,
+      "reads_change_text": "+2.4万",
       "url": "https://fanqienovel.com/page/7706157431046294553",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc4e4807379fe60eb73b4f1d7b40e8eba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281429&x-signature=okPSP22vyTve2QtQPRdcTheu%2BM8%3D"
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc4e4807379fe60eb73b4f1d7b40e8eba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367569&x-signature=7oaWSp9nAQVI7jtlksxbCicn3lo%3D"
+    },
+    {
+      "title": "危！她钓的顶级权贵都是疯批变态",
+      "author": "墨墨是墨爷",
+      "category": "现言脑洞",
+      "rank": 4,
+      "reads": "15.6万",
+      "reads_value": 156000.0,
+      "reads_change": 22000.0,
+      "reads_change_text": "+2.2万",
+      "url": "https://fanqienovel.com/page/7702999175805275198",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o229751864d1395fdc6f7d0717472bfb8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367464&x-signature=HpBjcNZQR9DrW%2BTz5nVFQJ%2F2zOY%3D"
+    },
+    {
+      "title": "神雕：穿成穆念慈，改写杨过命运",
+      "author": "柳檀",
+      "category": "女频衍生",
+      "rank": 4,
+      "reads": "7.5万",
+      "reads_value": 75000.0,
+      "reads_change": 21000.0,
+      "reads_change_text": "+2.1万",
+      "url": "https://fanqienovel.com/page/7692486439350586430",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc2652c1ba9d7baafa0205e8a389a5167~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367418&x-signature=MjAynycNgmPbC%2BBjQS9vlBCDu5Y%3D"
+    },
+    {
+      "title": "把主任叫成主人是要被亲哭的",
+      "author": "小岛雾",
+      "category": "职场婚恋",
+      "rank": 4,
+      "reads": "7.6万",
+      "reads_value": 76000.0,
+      "reads_change": 16000.0,
+      "reads_change_text": "+1.6万",
+      "url": "https://fanqienovel.com/page/7632341088782535742",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a3f3b7e42156ee6cefe98b93e5802ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367557&x-signature=2pSEIK9%2BF%2F2EtAA6%2Fz4Prp3om2U%3D"
     },
     {
       "title": "抱对大腿后，我吃成了西游天花板",
       "author": "不是人间惊鸿客",
       "category": "女频衍生",
       "rank": 3,
-      "reads": "7.8万",
-      "reads_value": 78000.0,
-      "reads_change": 28000.0,
-      "reads_change_text": "+2.8万",
+      "reads": "9.2万",
+      "reads_value": 92000.0,
+      "reads_change": 14000.0,
+      "reads_change_text": "+1.4万",
       "url": "https://fanqienovel.com/page/7705641300174851096",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obfb59bed635bee8e60d7ffe5d25d1c92~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281274&x-signature=ci0fRiEnn1IbH8TT%2F9bMYQfE0cY%3D"
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obfb59bed635bee8e60d7ffe5d25d1c92~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367418&x-signature=VGr8calFGozRYWxJVWtk7TrZQnA%3D"
     },
     {
-      "title": "危！她钓的顶级权贵都是疯批变态",
-      "author": "墨墨是墨爷",
+      "title": "欲囚玫瑰",
+      "author": "霍嘉也",
+      "category": "豪门总裁",
+      "rank": 12,
+      "reads": "10.6万",
+      "reads_value": 106000.0,
+      "reads_change": 14000.0,
+      "reads_change_text": "+1.4万",
+      "url": "https://fanqienovel.com/page/7691620361460272190",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o11bf147ab0c74e68dc9d108c4c184678~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367572&x-signature=VXM%2FpbStEwgfKgDs4BN%2BNMA7udQ%3D"
+    },
+    {
+      "title": "被修仙界天道踹到国运求生后",
+      "author": "多多妹来了",
       "category": "现言脑洞",
-      "rank": 5,
-      "reads": "13.4万",
-      "reads_value": 134000.0,
-      "reads_change": 22000.0,
-      "reads_change_text": "+2.2万",
-      "url": "https://fanqienovel.com/page/7702999175805275198",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o229751864d1395fdc6f7d0717472bfb8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281321&x-signature=1uIWrcLPUe5T%2BxD648Xlzm60f9U%3D"
-    },
-    {
-      "title": "五零假千金？不，她是共和国功勋",
-      "author": "飞云江水",
-      "category": "年代",
-      "rank": 1,
-      "reads": "21.3万",
-      "reads_value": 213000.0,
-      "reads_change": 21000.0,
-      "reads_change_text": "+2.1万",
-      "url": "https://fanqienovel.com/page/7696461030020353049",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o579b79099666d5794f839d830239f7b5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281309&x-signature=ZXwdKGQkFAbayh9ESKmQEDcQcdQ%3D"
-    },
-    {
-      "title": "上朝第一天，吃瓜自爆我女扮男装",
-      "author": "悠悠哉又哉",
-      "category": "古言脑洞",
-      "rank": 1,
-      "reads": "54.5万",
-      "reads_value": 545000.0,
-      "reads_change": 20000.0,
-      "reads_change_text": "+2.0万",
-      "url": "https://fanqienovel.com/page/7681650827315907608",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o27dfa2dc6fd59540106e525a028dae6f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281356&x-signature=bgigNqoHZgVIHR30fSEYnZU%2FzdU%3D"
-    },
-    {
-      "title": "把主任叫成主人是要被亲哭的",
-      "author": "小岛雾",
-      "category": "职场婚恋",
-      "rank": 5,
-      "reads": "6万",
-      "reads_value": 60000.0,
-      "reads_change": 19000.0,
-      "reads_change_text": "+1.9万",
-      "url": "https://fanqienovel.com/page/7632341088782535742",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a3f3b7e42156ee6cefe98b93e5802ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281414&x-signature=JAxppfXpeWJaunrtcCx1XrFjXNU%3D"
-    },
-    {
-      "title": "末世胎穿年代独生女，我是王继宗",
-      "author": "三采",
-      "category": "年代",
       "rank": 8,
-      "reads": "7.6万",
-      "reads_value": 76000.0,
-      "reads_change": 18000.0,
-      "reads_change_text": "+1.8万",
-      "url": "https://fanqienovel.com/page/7698242928845523992",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa97767b3f8041a740e98cb6278e1f869~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281309&x-signature=0cH2fv7noTqezKsUr51D5kW3X3o%3D"
-    },
-    {
-      "title": "强占男配肥村姑？靠圣母系统变美",
-      "author": "太史婴",
-      "category": "年代",
-      "rank": 3,
-      "reads": "13.1万",
-      "reads_value": 131000.0,
-      "reads_change": 17000.0,
-      "reads_change_text": "+1.7万",
-      "url": "https://fanqienovel.com/page/7701908526125288472",
-      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o78778b1d60d550c246dd125fe4670a62~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796281309&x-signature=wcEfgexN3RyegxzY6opIugy5SiU%3D"
+      "reads": "10.9万",
+      "reads_value": 109000.0,
+      "reads_change": 13000.0,
+      "reads_change_text": "+1.3万",
+      "url": "https://fanqienovel.com/page/7676328002799553598",
+      "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o87550984dce238dd629a09ffeba214ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796367464&x-signature=imxUOnO5vMU0AiD7pZz2wIZoaCI%3D"
     }
   ],
   "theme_shift": {
@@ -364,60 +364,54 @@
     "up": [
       {
         "name": "系统",
-        "count": 31,
-        "prev_count": 11,
-        "change": 20
-      },
-      {
-        "name": "团宠",
-        "count": 13,
-        "prev_count": 4,
-        "change": 9
-      },
-      {
-        "name": "重生",
-        "count": 17,
-        "prev_count": 9,
-        "change": 8
-      },
-      {
-        "name": "无CP",
-        "count": 12,
-        "prev_count": 4,
-        "change": 8
-      },
-      {
-        "name": "年代",
-        "count": 11,
-        "prev_count": 3,
-        "change": 8
-      },
-      {
-        "name": "直播",
-        "count": 10,
-        "prev_count": 3,
-        "change": 7
+        "count": 29,
+        "prev_count": 14,
+        "change": 15
       },
       {
         "name": "双洁",
-        "count": 17,
+        "count": 23,
+        "prev_count": 9,
+        "change": 14
+      },
+      {
+        "name": "重生",
+        "count": 22,
         "prev_count": 11,
-        "change": 6
+        "change": 11
       },
       {
         "name": "快穿",
+        "count": 19,
+        "prev_count": 8,
+        "change": 11
+      },
+      {
+        "name": "团宠",
+        "count": 14,
+        "prev_count": 4,
+        "change": 10
+      },
+      {
+        "name": "年代",
+        "count": 13,
+        "prev_count": 3,
+        "change": 10
+      },
+      {
+        "name": "空间",
         "count": 15,
-        "prev_count": 9,
+        "prev_count": 7,
+        "change": 8
+      },
+      {
+        "name": "异能",
+        "count": 8,
+        "prev_count": 2,
         "change": 6
       }
     ],
     "down": [
-      {
-        "name": "强制爱",
-        "count": 0,
-        "prev_count": 5,
-        "change": -5
-      },
       {
         "name": "暗恋",
         "count": 4,
@@ -425,9 +419,21 @@
         "change": -3
       },
       {
-        "name": "真假千金",
-        "count": 3,
-        "prev_count": 5,
+        "name": "强制爱",
+        "count": 1,
+        "prev_count": 4,
+        "change": -3
+      },
+      {
+        "name": "炮灰",
+        "count": 7,
+        "prev_count": 9,
+        "change": -2
+      },
+      {
+        "name": "穿书",
+        "count": 5,
+        "prev_count": 7,
         "change": -2
       },
       {
@@ -437,25 +443,19 @@
         "change": -2
       },
       {
+        "name": "真假千金",
+        "count": 3,
+        "prev_count": 4,
+        "change": -1
+      },
+      {
         "name": "天灾",
         "count": 2,
         "prev_count": 3,
         "change": -1
       },
       {
-        "name": "追妻",
-        "count": 2,
-        "prev_count": 3,
-        "change": -1
-      },
-      {
-        "name": "悬疑",
-        "count": 1,
-        "prev_count": 2,
-        "change": -1
-      },
-      {
-        "name": "权臣",
+        "name": "萌宝",
         "count": 0,
         "prev_count": 1,
         "change": -1
@@ -465,79 +465,79 @@
   "category_board": [
     {
       "name": "古风世情",
-      "new_count": 1,
-      "dropped_count": 1,
-      "reads_growth_total": 14000.0,
+      "new_count": 2,
+      "dropped_count": 2,
+      "reads_growth_total": 22000.0,
       "top_riser": {
-        "title": "病弱炮灰他不想活了",
-        "change": "+5"
+        "title": "开局宛城，天幕曝光她是顶级谋主",
+        "change": "+3"
       }
     },
     {
       "name": "科幻末世",
       "new_count": 3,
       "dropped_count": 3,
-      "reads_growth_total": 0.0,
+      "reads_growth_total": 1000.0,
       "top_riser": {
-        "title": "家族最弱万人嫌为何被团宠了",
-        "change": "+3"
+        "title": "末世杀青戏份后，摆烂炮灰成团宠",
+        "change": "+4"
       }
     },
     {
       "name": "游戏体育",
       "new_count": 0,
       "dropped_count": 0,
-      "reads_growth_total": 510.0,
+      "reads_growth_total": -2938.0,
       "top_riser": {
-        "title": "穿成炮灰的我，蹭上了女主金手指",
-        "change": "+1"
+        "title": "安陵容重生在现代当花滑世界冠军",
+        "change": "+5"
       }
     },
     {
       "name": "女频衍生",
       "new_count": 2,
       "dropped_count": 2,
-      "reads_growth_total": 43000.0,
+      "reads_growth_total": 19000.0,
       "top_riser": {
-        "title": "抱对大腿后，我吃成了西游天花板",
-        "change": "+5"
+        "title": "神雕：穿成穆念慈，改写杨过命运",
+        "change": "+4"
       }
     },
     {
       "name": "玄幻言情",
-      "new_count": 2,
-      "dropped_count": 2,
-      "reads_growth_total": -12000.0,
+      "new_count": 0,
+      "dropped_count": 0,
+      "reads_growth_total": -15000.0,
       "top_riser": {
-        "title": "替嫁：被废的落魄夫君是灭世邪尊",
+        "title": "绑定戴夫系统，向日葵伪装光明神",
         "change": "+4"
       }
     },
     {
       "name": "种田",
-      "new_count": 2,
-      "dropped_count": 2,
+      "new_count": 1,
+      "dropped_count": 1,
       "reads_growth_total": 17000.0,
       "top_riser": {
-        "title": "魂穿农女有空间战神王爷独予盛宠",
-        "change": "+3"
+        "title": "古代宝妈通两界，荒年粮肉满仓",
+        "change": "+2"
       }
     },
     {
       "name": "年代",
-      "new_count": 2,
-      "dropped_count": 2,
-      "reads_growth_total": 31000.0,
+      "new_count": 3,
+      "dropped_count": 3,
+      "reads_growth_total": 17000.0,
       "top_riser": {
-        "title": "末世胎穿年代独生女，我是王继宗",
-        "change": "+7"
+        "title": "要疯了，大佬怎么都来抢我当孙媳",
+        "change": "+5"
       }
     },
     {
       "name": "现言脑洞",
-      "new_count": 2,
-      "dropped_count": 2,
-      "reads_growth_total": 60000.0,
+      "new_count": 0,
+      "dropped_count": 0,
+      "reads_growth_total": 47000.0,
       "top_riser": {
         "title": "被修仙界天道踹到国运求生后",
         "change": "+3"
@@ -545,41 +545,41 @@
     },
     {
       "name": "宫斗宅斗",
-      "new_count": 0,
-      "dropped_count": 0,
+      "new_count": 2,
+      "dropped_count": 2,
       "reads_growth_total": 2000.0,
       "top_riser": {
-        "title": "帐中情：阴湿九千岁夜夜翻我窗",
-        "change": "+4"
+        "title": "太子强娶：殿下独宠掌中娇",
+        "change": "+2"
       }
     },
     {
       "name": "悬疑脑洞",
       "new_count": 1,
       "dropped_count": 1,
-      "reads_growth_total": 6000.0,
+      "reads_growth_total": 7000.0,
       "top_riser": {
-        "title": "盗墓：谁家小祖宗写的日记这么野",
-        "change": "+2"
+        "title": "什么诡异？那是我柔弱可欺的家人",
+        "change": "+5"
       }
     },
     {
       "name": "古言脑洞",
-      "new_count": 1,
-      "dropped_count": 1,
-      "reads_growth_total": 32000.0,
+      "new_count": 2,
+      "dropped_count": 2,
+      "reads_growth_total": 13000.0,
       "top_riser": {
-        "title": "听真千金心声，皇城权贵瑟瑟发抖",
-        "change": "+1"
+        "title": "大秦：寡人的先生是个神人",
+        "change": "+3"
       }
     },
     {
       "name": "快穿",
-      "new_count": 2,
-      "dropped_count": 2,
-      "reads_growth_total": 1000.0,
+      "new_count": 3,
+      "dropped_count": 3,
+      "reads_growth_total": -3000.0,
       "top_riser": {
-        "title": "快穿之背景板万人迷被一见钟情了",
+        "title": "快穿：顶美汉子茶抢走所有男主们",
         "change": "+3"
       }
     },
@@ -587,60 +587,60 @@
       "name": "青春甜宠",
       "new_count": 1,
       "dropped_count": 1,
-      "reads_growth_total": 12000.0,
+      "reads_growth_total": 45000.0,
       "top_riser": {
-        "title": "在贵族学院当万人迷路人甲",
-        "change": "+4"
+        "title": "被阴湿变态视奸一年后，我摆烂了",
+        "change": "+7"
       }
     },
     {
       "name": "星光璀璨",
       "new_count": 2,
       "dropped_count": 2,
-      "reads_growth_total": 4000.0,
+      "reads_growth_total": 9000.0,
       "top_riser": {
-        "title": "小小练习生，炸翻娱乐圈",
-        "change": "+2"
-      }
-    },
-    {
-      "name": "女频悬疑",
-      "new_count": 1,
-      "dropped_count": 1,
-      "reads_growth_total": 5816.0,
-      "top_riser": {
-        "title": "都说了我能看见亡魂【见魂】",
-        "change": "+4"
-      }
-    },
-    {
-      "name": "职场婚恋",
-      "new_count": 2,
-      "dropped_count": 2,
-      "reads_growth_total": 13000.0,
-      "top_riser": {
-        "title": "把主任叫成主人是要被亲哭的",
+        "title": "直播恋爱本，我把祖师爷撩成翘嘴",
         "change": "+5"
       }
     },
     {
-      "name": "豪门总裁",
-      "new_count": 0,
-      "dropped_count": 0,
-      "reads_growth_total": 121000.0,
+      "name": "女频悬疑",
+      "new_count": 2,
+      "dropped_count": 2,
+      "reads_growth_total": -434.0,
       "top_riser": {
-        "title": "毕业第一年，怀了千亿大佬的崽",
-        "change": "+7"
+        "title": "都说了我能看见亡魂【见魂】",
+        "change": "+3"
+      }
+    },
+    {
+      "name": "职场婚恋",
+      "new_count": 1,
+      "dropped_count": 1,
+      "reads_growth_total": 12000.0,
+      "top_riser": {
+        "title": "女尊：开局送的老婆怎么呆呆的？",
+        "change": "+4"
+      }
+    },
+    {
+      "name": "豪门总裁",
+      "new_count": 1,
+      "dropped_count": 1,
+      "reads_growth_total": 138000.0,
+      "top_riser": {
+        "title": "欲囚玫瑰",
+        "change": "+5"
       }
     },
     {
       "name": "民国言情",
       "new_count": 1,
       "dropped_count": 1,
-      "reads_growth_total": 14880.0,
+      "reads_growth_total": 8524.0,
       "top_riser": {
-        "title": "抗战1938：社恐在民国开宝箱",
-        "change": "+5"
+        "title": "心红手黑路子野，我是抗联你腕姐",
+        "change": "+2"
       }
     }
   ]
