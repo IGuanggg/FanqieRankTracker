@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-31",
-  "prev_date": "2026-12-30",
+  "date": "2027-01-01",
+  "prev_date": "2026-12-31",
   "periods": {
     "7": {
       "period": "近 7 日",
       "source": "rule",
-      "summary": "近 7 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、古言脑洞、现言脑洞 的新增在读更集中；新书题材上 系统、重生、双洁、团宠、甜宠、女配 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。相较前一窗口，年代(+7)、穿书(+6)、先婚后爱(+6)、甜宠(+5) 题材热度上升。黑马方面，《有钱有肉有空间，管你是真假千金》（年代第9名）阅读增量+1.8万最突出。",
-      "fallback_summary": "近 7 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、古言脑洞、现言脑洞 的新增在读更集中；新书题材上 系统、重生、双洁、团宠、甜宠、女配 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。相较前一窗口，年代(+7)、穿书(+6)、先婚后爱(+6)、甜宠(+5) 题材热度上升。黑马方面，《有钱有肉有空间，管你是真假千金》（年代第9名）阅读增量+1.8万最突出。",
+      "summary": "近 7 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、古言脑洞、现言脑洞 的新增在读更集中；新书题材上 系统、双洁、甜宠、重生、团宠、空间 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。相较前一窗口，先婚后爱(+8)、年代(+6)、暗恋(+6)、异能(+4) 题材热度上升。黑马方面，《娇纵妻子变乖后，竹马老公跪着哄》（豪门总裁第13名）阅读增量+2.8万最突出。",
+      "fallback_summary": "近 7 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、古言脑洞、现言脑洞 的新增在读更集中；新书题材上 系统、双洁、甜宠、重生、团宠、空间 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。相较前一窗口，先婚后爱(+8)、年代(+6)、暗恋(+6)、异能(+4) 题材热度上升。黑马方面，《娇纵妻子变乖后，竹马老公跪着哄》（豪门总裁第13名）阅读增量+2.8万最突出。",
       "hot_genres": [
         {
           "name": "现代言情",
-          "score": 1097000,
-          "new_count": 32,
-          "dropped_count": 32,
+          "score": 1110000,
+          "new_count": 31,
+          "dropped_count": 31,
           "read_count": 84,
-          "read_growth_total": 1097000.0,
+          "read_growth_total": 1110000.0,
           "active_days": 28,
           "lead_category": "豪门总裁",
           "categories": [
@@ -26,11 +26,11 @@
         },
         {
           "name": "古风言情",
-          "score": 520033,
-          "new_count": 31,
-          "dropped_count": 31,
+          "score": 499942,
+          "new_count": 30,
+          "dropped_count": 30,
           "read_count": 84,
-          "read_growth_total": 520033.0,
+          "read_growth_total": 499942.0,
           "active_days": 28,
           "lead_category": "古言脑洞",
           "categories": [
@@ -42,11 +42,11 @@
         },
         {
           "name": "幻想言情",
-          "score": 453865,
-          "new_count": 37,
-          "dropped_count": 37,
+          "score": 466687,
+          "new_count": 33,
+          "dropped_count": 33,
           "read_count": 84,
-          "read_growth_total": 453865.0,
+          "read_growth_total": 466687.0,
           "active_days": 28,
           "lead_category": "悬疑脑洞",
           "categories": [
@@ -57,140 +57,130 @@
           ]
         },
         {
-          "name": "快穿衍生",
-          "score": 349000,
-          "new_count": 15,
-          "dropped_count": 15,
-          "read_count": 42,
-          "read_growth_total": 349000.0,
-          "active_days": 14,
-          "lead_category": "快穿",
-          "categories": [
-            "快穿",
-            "女频衍生"
-          ]
-        },
-        {
           "name": "年代民国",
-          "score": 319000,
-          "new_count": 15,
-          "dropped_count": 15,
+          "score": 339464,
+          "new_count": 14,
+          "dropped_count": 14,
           "read_count": 42,
-          "read_growth_total": 319000.0,
+          "read_growth_total": 339464.0,
           "active_days": 14,
           "lead_category": "年代",
           "categories": [
             "年代",
             "民国言情"
           ]
+        },
+        {
+          "name": "快穿衍生",
+          "score": 339000,
+          "new_count": 15,
+          "dropped_count": 15,
+          "read_count": 42,
+          "read_growth_total": 339000.0,
+          "active_days": 14,
+          "lead_category": "快穿",
+          "categories": [
+            "快穿",
+            "女频衍生"
+          ]
         }
       ],
       "hot_types": [
         {
           "name": "豪门总裁",
-          "score": 472000,
+          "score": 496000,
           "new_count": 9,
           "dropped_count": 9,
           "read_count": 21,
-          "read_growth_total": 472000.0,
+          "read_growth_total": 496000.0,
           "active_days": 7
         },
         {
           "name": "古言脑洞",
-          "score": 339000,
+          "score": 329000,
           "new_count": 11,
           "dropped_count": 11,
           "read_count": 21,
-          "read_growth_total": 339000.0,
+          "read_growth_total": 329000.0,
           "active_days": 7
         },
         {
           "name": "现言脑洞",
           "score": 327000,
-          "new_count": 10,
-          "dropped_count": 10,
+          "new_count": 9,
+          "dropped_count": 9,
           "read_count": 21,
           "read_growth_total": 327000.0,
           "active_days": 7
         },
         {
           "name": "年代",
-          "score": 254000,
-          "new_count": 10,
-          "dropped_count": 10,
+          "score": 276000,
+          "new_count": 9,
+          "dropped_count": 9,
           "read_count": 21,
-          "read_growth_total": 254000.0,
+          "read_growth_total": 276000.0,
           "active_days": 7
         },
         {
           "name": "青春甜宠",
-          "score": 228000,
-          "new_count": 7,
-          "dropped_count": 7,
+          "score": 225000,
+          "new_count": 6,
+          "dropped_count": 6,
           "read_count": 21,
-          "read_growth_total": 228000.0,
+          "read_growth_total": 225000.0,
           "active_days": 7
         },
         {
           "name": "快穿",
-          "score": 223000,
-          "new_count": 7,
-          "dropped_count": 7,
+          "score": 224000,
+          "new_count": 8,
+          "dropped_count": 8,
           "read_count": 21,
-          "read_growth_total": 223000.0,
+          "read_growth_total": 224000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 32,
-          "category_count": 14
-        },
-        {
-          "name": "重生",
-          "count": 15,
-          "category_count": 10
+          "count": 30,
+          "category_count": 12
         },
         {
           "name": "双洁",
           "count": 15,
-          "category_count": 9
-        },
-        {
-          "name": "团宠",
-          "count": 14,
-          "category_count": 7
+          "category_count": 8
         },
         {
           "name": "甜宠",
           "count": 13,
-          "category_count": 11
+          "category_count": 10
         },
         {
-          "name": "女配",
-          "count": 12,
-          "category_count": 8
+          "name": "重生",
+          "count": 13,
+          "category_count": 9
+        },
+        {
+          "name": "团宠",
+          "count": 13,
+          "category_count": 9
         },
         {
           "name": "空间",
-          "count": 12,
-          "category_count": 6
+          "count": 11,
+          "category_count": 5
         },
         {
-          "name": "无CP",
+          "name": "女配",
           "count": 10,
           "category_count": 7
         },
         {
-          "name": "穿书",
-          "count": 9,
+          "name": "先婚后爱",
+          "count": 10,
           "category_count": 7
-        },
-        {
-          "name": "末世",
-          "count": 9,
-          "category_count": 5
         },
         {
           "name": "年代",
@@ -198,18 +188,28 @@
           "category_count": 3
         },
         {
+          "name": "穿书",
+          "count": 8,
+          "category_count": 7
+        },
+        {
           "name": "炮灰",
           "count": 8,
           "category_count": 6
         },
         {
-          "name": "豪门",
-          "count": 8,
-          "category_count": 5
+          "name": "末世",
+          "count": 7,
+          "category_count": 4
         },
         {
-          "name": "先婚后爱",
-          "count": 8,
+          "name": "修仙",
+          "count": 7,
+          "category_count": 4
+        },
+        {
+          "name": "反派",
+          "count": 6,
           "category_count": 5
         }
       ]
@@ -217,16 +217,16 @@
     "14": {
       "period": "近 14 日",
       "source": "rule",
-      "summary": "近 14 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、年代、古言脑洞 的新增在读更集中；新书题材上 系统、重生、双洁、团宠、甜宠、末世 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
-      "fallback_summary": "近 14 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、年代、古言脑洞 的新增在读更集中；新书题材上 系统、重生、双洁、团宠、甜宠、末世 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "summary": "近 14 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、年代、古言脑洞 的新增在读更集中；新书题材上 系统、重生、双洁、团宠、甜宠、空间 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "fallback_summary": "近 14 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、年代、古言脑洞 的新增在读更集中；新书题材上 系统、重生、双洁、团宠、甜宠、空间 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
       "hot_genres": [
         {
           "name": "现代言情",
-          "score": 2171000,
-          "new_count": 76,
-          "dropped_count": 76,
+          "score": 2202000,
+          "new_count": 72,
+          "dropped_count": 72,
           "read_count": 168,
-          "read_growth_total": 2171000.0,
+          "read_growth_total": 2202000.0,
           "active_days": 56,
           "lead_category": "豪门总裁",
           "categories": [
@@ -238,11 +238,11 @@
         },
         {
           "name": "古风言情",
-          "score": 1170033,
-          "new_count": 65,
-          "dropped_count": 65,
+          "score": 1097942,
+          "new_count": 63,
+          "dropped_count": 63,
           "read_count": 168,
-          "read_growth_total": 1170033.0,
+          "read_growth_total": 1097942.0,
           "active_days": 56,
           "lead_category": "古言脑洞",
           "categories": [
@@ -254,11 +254,11 @@
         },
         {
           "name": "幻想言情",
-          "score": 832628,
-          "new_count": 73,
-          "dropped_count": 73,
+          "score": 836450,
+          "new_count": 70,
+          "dropped_count": 70,
           "read_count": 168,
-          "read_growth_total": 832628.0,
+          "read_growth_total": 836450.0,
           "active_days": 56,
           "lead_category": "悬疑脑洞",
           "categories": [
@@ -270,11 +270,11 @@
         },
         {
           "name": "快穿衍生",
-          "score": 816000,
+          "score": 794000,
           "new_count": 35,
           "dropped_count": 35,
           "read_count": 84,
-          "read_growth_total": 816000.0,
+          "read_growth_total": 794000.0,
           "active_days": 28,
           "lead_category": "快穿",
           "categories": [
@@ -284,11 +284,11 @@
         },
         {
           "name": "年代民国",
-          "score": 781811,
+          "score": 764275,
           "new_count": 29,
           "dropped_count": 29,
           "read_count": 84,
-          "read_growth_total": 781811.0,
+          "read_growth_total": 764275.0,
           "active_days": 28,
           "lead_category": "年代",
           "categories": [
@@ -300,145 +300,145 @@
       "hot_types": [
         {
           "name": "豪门总裁",
-          "score": 980000,
-          "new_count": 20,
-          "dropped_count": 20,
+          "score": 1007000,
+          "new_count": 16,
+          "dropped_count": 16,
           "read_count": 42,
-          "read_growth_total": 980000.0,
+          "read_growth_total": 1007000.0,
           "active_days": 14
         },
         {
           "name": "年代",
-          "score": 628000,
+          "score": 618000,
           "new_count": 18,
           "dropped_count": 18,
           "read_count": 42,
-          "read_growth_total": 628000.0,
+          "read_growth_total": 618000.0,
           "active_days": 14
         },
         {
           "name": "古言脑洞",
-          "score": 588000,
-          "new_count": 20,
-          "dropped_count": 20,
+          "score": 586000,
+          "new_count": 19,
+          "dropped_count": 19,
           "read_count": 42,
-          "read_growth_total": 588000.0,
+          "read_growth_total": 586000.0,
           "active_days": 14
         },
         {
           "name": "快穿",
-          "score": 550000,
-          "new_count": 17,
-          "dropped_count": 17,
+          "score": 536000,
+          "new_count": 18,
+          "dropped_count": 18,
           "read_count": 42,
-          "read_growth_total": 550000.0,
+          "read_growth_total": 536000.0,
           "active_days": 14
         },
         {
           "name": "现言脑洞",
-          "score": 532000,
-          "new_count": 26,
-          "dropped_count": 26,
+          "score": 534000,
+          "new_count": 25,
+          "dropped_count": 25,
           "read_count": 42,
-          "read_growth_total": 532000.0,
+          "read_growth_total": 534000.0,
           "active_days": 14
         },
         {
           "name": "青春甜宠",
-          "score": 418000,
+          "score": 429000,
           "new_count": 18,
           "dropped_count": 18,
           "read_count": 42,
-          "read_growth_total": 418000.0,
+          "read_growth_total": 429000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 60,
-          "category_count": 15
+          "count": 58,
+          "category_count": 14
         },
         {
           "name": "重生",
-          "count": 37,
-          "category_count": 16
+          "count": 32,
+          "category_count": 14
         },
         {
           "name": "双洁",
-          "count": 30,
+          "count": 31,
           "category_count": 12
         },
         {
           "name": "团宠",
-          "count": 26,
+          "count": 24,
           "category_count": 11
         },
         {
           "name": "甜宠",
-          "count": 21,
+          "count": 23,
           "category_count": 14
-        },
-        {
-          "name": "末世",
-          "count": 21,
-          "category_count": 7
-        },
-        {
-          "name": "女配",
-          "count": 19,
-          "category_count": 8
         },
         {
           "name": "空间",
           "count": 19,
-          "category_count": 7
+          "category_count": 6
         },
         {
-          "name": "无CP",
+          "name": "女配",
           "count": 18,
           "category_count": 8
         },
         {
+          "name": "末世",
+          "count": 18,
+          "category_count": 7
+        },
+        {
+          "name": "穿书",
+          "count": 15,
+          "category_count": 10
+        },
+        {
           "name": "炮灰",
-          "count": 16,
+          "count": 15,
           "category_count": 7
         },
         {
           "name": "快穿",
-          "count": 16,
+          "count": 15,
           "category_count": 2
         },
         {
-          "name": "反派",
+          "name": "无CP",
           "count": 14,
-          "category_count": 9
+          "category_count": 6
         },
         {
-          "name": "豪门",
+          "name": "反派",
           "count": 13,
-          "category_count": 5
+          "category_count": 8
         },
         {
-          "name": "穿书",
+          "name": "先婚后爱",
           "count": 12,
-          "category_count": 9
+          "category_count": 8
         }
       ]
     },
     "30": {
       "period": "近 30 日",
       "source": "rule",
-      "summary": "近 30 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、现言脑洞、快穿 的新增在读更集中；新书题材上 系统、重生、双洁、末世、团宠、女配 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
-      "fallback_summary": "近 30 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、现言脑洞、快穿 的新增在读更集中；新书题材上 系统、重生、双洁、末世、团宠、女配 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "summary": "近 30 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、现言脑洞、年代 的新增在读更集中；新书题材上 系统、重生、双洁、末世、炮灰、快穿 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "fallback_summary": "近 30 日里，现代言情、古风言情 的阅读增长更强，具体分类以 豪门总裁、现言脑洞、年代 的新增在读更集中；新书题材上 系统、重生、双洁、末世、炮灰、快穿 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
       "hot_genres": [
         {
           "name": "现代言情",
-          "score": 5367000,
-          "new_count": 173,
-          "dropped_count": 173,
+          "score": 5178000,
+          "new_count": 169,
+          "dropped_count": 169,
           "read_count": 359,
-          "read_growth_total": 5367000.0,
+          "read_growth_total": 5178000.0,
           "active_days": 120,
           "lead_category": "豪门总裁",
           "categories": [
@@ -450,11 +450,11 @@
         },
         {
           "name": "古风言情",
-          "score": 3330033,
+          "score": 3165942,
           "new_count": 169,
           "dropped_count": 169,
           "read_count": 357,
-          "read_growth_total": 3330033.0,
+          "read_growth_total": 3165942.0,
           "active_days": 120,
           "lead_category": "古言脑洞",
           "categories": [
@@ -466,11 +466,11 @@
         },
         {
           "name": "幻想言情",
-          "score": 2191457,
-          "new_count": 185,
-          "dropped_count": 185,
+          "score": 2116279,
+          "new_count": 181,
+          "dropped_count": 181,
           "read_count": 358,
-          "read_growth_total": 2191457.0,
+          "read_growth_total": 2116279.0,
           "active_days": 120,
           "lead_category": "科幻末世",
           "categories": [
@@ -482,11 +482,11 @@
         },
         {
           "name": "快穿衍生",
-          "score": 2007000,
+          "score": 1888000,
           "new_count": 82,
           "dropped_count": 82,
           "read_count": 180,
-          "read_growth_total": 2007000.0,
+          "read_growth_total": 1888000.0,
           "active_days": 60,
           "lead_category": "快穿",
           "categories": [
@@ -496,11 +496,11 @@
         },
         {
           "name": "年代民国",
-          "score": 1646865,
-          "new_count": 75,
-          "dropped_count": 75,
+          "score": 1648950,
+          "new_count": 76,
+          "dropped_count": 76,
           "read_count": 178,
-          "read_growth_total": 1646865.0,
+          "read_growth_total": 1648950.0,
           "active_days": 60,
           "lead_category": "年代",
           "categories": [
@@ -512,94 +512,79 @@
       "hot_types": [
         {
           "name": "豪门总裁",
-          "score": 2064000,
-          "new_count": 39,
-          "dropped_count": 39,
+          "score": 1975000,
+          "new_count": 36,
+          "dropped_count": 36,
           "read_count": 90,
-          "read_growth_total": 2064000.0,
+          "read_growth_total": 1975000.0,
           "active_days": 30
         },
         {
           "name": "现言脑洞",
-          "score": 1678000,
-          "new_count": 49,
-          "dropped_count": 49,
+          "score": 1655000,
+          "new_count": 48,
+          "dropped_count": 48,
           "read_count": 90,
-          "read_growth_total": 1678000.0,
-          "active_days": 30
-        },
-        {
-          "name": "快穿",
-          "score": 1402000,
-          "new_count": 39,
-          "dropped_count": 39,
-          "read_count": 90,
-          "read_growth_total": 1402000.0,
+          "read_growth_total": 1655000.0,
           "active_days": 30
         },
         {
           "name": "年代",
-          "score": 1344000,
-          "new_count": 49,
-          "dropped_count": 49,
+          "score": 1345000,
+          "new_count": 50,
+          "dropped_count": 50,
           "read_count": 88,
-          "read_growth_total": 1344000.0,
+          "read_growth_total": 1345000.0,
+          "active_days": 30
+        },
+        {
+          "name": "快穿",
+          "score": 1309000,
+          "new_count": 40,
+          "dropped_count": 40,
+          "read_count": 90,
+          "read_growth_total": 1309000.0,
           "active_days": 30
         },
         {
           "name": "古言脑洞",
-          "score": 1048000,
-          "new_count": 41,
-          "dropped_count": 41,
+          "score": 1035000,
+          "new_count": 42,
+          "dropped_count": 42,
           "read_count": 88,
-          "read_growth_total": 1048000.0,
+          "read_growth_total": 1035000.0,
           "active_days": 30
         },
         {
           "name": "宫斗宅斗",
-          "score": 1047000,
-          "new_count": 43,
-          "dropped_count": 43,
+          "score": 997000,
+          "new_count": 42,
+          "dropped_count": 42,
           "read_count": 89,
-          "read_growth_total": 1047000.0,
+          "read_growth_total": 997000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 106,
+          "count": 107,
           "category_count": 15
         },
         {
           "name": "重生",
-          "count": 63,
-          "category_count": 16
+          "count": 59,
+          "category_count": 15
         },
         {
           "name": "双洁",
-          "count": 57,
+          "count": 56,
           "category_count": 15
         },
         {
           "name": "末世",
-          "count": 43,
+          "count": 41,
           "category_count": 8
-        },
-        {
-          "name": "团宠",
-          "count": 39,
-          "category_count": 14
-        },
-        {
-          "name": "女配",
-          "count": 37,
-          "category_count": 11
-        },
-        {
-          "name": "甜宠",
-          "count": 36,
-          "category_count": 15
         },
         {
           "name": "炮灰",
@@ -612,29 +597,44 @@
           "category_count": 5
         },
         {
+          "name": "团宠",
+          "count": 35,
+          "category_count": 15
+        },
+        {
+          "name": "甜宠",
+          "count": 35,
+          "category_count": 15
+        },
+        {
+          "name": "女配",
+          "count": 35,
+          "category_count": 11
+        },
+        {
           "name": "空间",
-          "count": 33,
+          "count": 34,
           "category_count": 8
         },
         {
           "name": "反派",
           "count": 27,
-          "category_count": 14
-        },
-        {
-          "name": "无CP",
-          "count": 27,
-          "category_count": 10
+          "category_count": 13
         },
         {
           "name": "追妻",
-          "count": 27,
+          "count": 25,
           "category_count": 8
         },
         {
-          "name": "豪门",
-          "count": 22,
-          "category_count": 6
+          "name": "无CP",
+          "count": 24,
+          "category_count": 9
+        },
+        {
+          "name": "穿书",
+          "count": 23,
+          "category_count": 13
         }
       ]
     },
@@ -646,12 +646,12 @@
       "hot_genres": [
         {
           "name": "现代言情",
-          "score": 49371000,
-          "new_count": 1522,
-          "dropped_count": 1522,
-          "read_count": 3077,
-          "read_growth_total": 49371000.0,
-          "active_days": 1032,
+          "score": 49523000,
+          "new_count": 1526,
+          "dropped_count": 1526,
+          "read_count": 3089,
+          "read_growth_total": 49523000.0,
+          "active_days": 1036,
           "lead_category": "豪门总裁",
           "categories": [
             "现言脑洞",
@@ -662,12 +662,12 @@
         },
         {
           "name": "古风言情",
-          "score": 24831609,
-          "new_count": 1612,
-          "dropped_count": 1613,
-          "read_count": 3081,
-          "read_growth_total": 24831609.0,
-          "active_days": 1032,
+          "score": 24886518,
+          "new_count": 1617,
+          "dropped_count": 1618,
+          "read_count": 3093,
+          "read_growth_total": 24886518.0,
+          "active_days": 1036,
           "lead_category": "古言脑洞",
           "categories": [
             "古风世情",
@@ -678,12 +678,12 @@
         },
         {
           "name": "幻想言情",
-          "score": 19902651,
-          "new_count": 1450,
-          "dropped_count": 1450,
-          "read_count": 3076,
-          "read_growth_total": 19902651.0,
-          "active_days": 1032,
+          "score": 19964473,
+          "new_count": 1454,
+          "dropped_count": 1454,
+          "read_count": 3088,
+          "read_growth_total": 19964473.0,
+          "active_days": 1036,
           "lead_category": "玄幻言情",
           "categories": [
             "玄幻言情",
@@ -694,12 +694,12 @@
         },
         {
           "name": "快穿衍生",
-          "score": 16053000,
-          "new_count": 835,
-          "dropped_count": 835,
-          "read_count": 1542,
-          "read_growth_total": 16053000.0,
-          "active_days": 516,
+          "score": 16092000,
+          "new_count": 837,
+          "dropped_count": 837,
+          "read_count": 1548,
+          "read_growth_total": 16092000.0,
+          "active_days": 518,
           "lead_category": "快穿",
           "categories": [
             "快穿",
@@ -708,12 +708,12 @@
         },
         {
           "name": "年代民国",
-          "score": 12508266,
-          "new_count": 785,
-          "dropped_count": 765,
-          "read_count": 1537,
-          "read_growth_total": 12508266.0,
-          "active_days": 516,
+          "score": 12573730,
+          "new_count": 787,
+          "dropped_count": 767,
+          "read_count": 1543,
+          "read_growth_total": 12573730.0,
+          "active_days": 518,
           "lead_category": "年代",
           "categories": [
             "年代",
@@ -724,57 +724,57 @@
       "hot_types": [
         {
           "name": "豪门总裁",
-          "score": 19293000,
+          "score": 19367000,
           "new_count": 366,
           "dropped_count": 366,
-          "read_count": 771,
-          "read_growth_total": 19293000.0,
-          "active_days": 258
+          "read_count": 774,
+          "read_growth_total": 19367000.0,
+          "active_days": 259
         },
         {
           "name": "现言脑洞",
-          "score": 13798000,
-          "new_count": 430,
-          "dropped_count": 430,
-          "read_count": 765,
-          "read_growth_total": 13798000.0,
-          "active_days": 258
+          "score": 13834000,
+          "new_count": 431,
+          "dropped_count": 431,
+          "read_count": 768,
+          "read_growth_total": 13834000.0,
+          "active_days": 259
         },
         {
           "name": "年代",
-          "score": 10380000,
-          "new_count": 493,
-          "dropped_count": 473,
-          "read_count": 766,
-          "read_growth_total": 10380000.0,
-          "active_days": 258
+          "score": 10440000,
+          "new_count": 494,
+          "dropped_count": 474,
+          "read_count": 769,
+          "read_growth_total": 10440000.0,
+          "active_days": 259
         },
         {
           "name": "青春甜宠",
-          "score": 10198000,
-          "new_count": 344,
-          "dropped_count": 344,
-          "read_count": 770,
-          "read_growth_total": 10198000.0,
-          "active_days": 258
+          "score": 10232000,
+          "new_count": 345,
+          "dropped_count": 345,
+          "read_count": 773,
+          "read_growth_total": 10232000.0,
+          "active_days": 259
         },
         {
           "name": "快穿",
-          "score": 9601000,
-          "new_count": 412,
-          "dropped_count": 412,
-          "read_count": 771,
-          "read_growth_total": 9601000.0,
-          "active_days": 258
+          "score": 9630000,
+          "new_count": 414,
+          "dropped_count": 414,
+          "read_count": 774,
+          "read_growth_total": 9630000.0,
+          "active_days": 259
         },
         {
           "name": "古言脑洞",
-          "score": 7856000,
-          "new_count": 393,
-          "dropped_count": 393,
-          "read_count": 769,
-          "read_growth_total": 7856000.0,
-          "active_days": 258
+          "score": 7890000,
+          "new_count": 394,
+          "dropped_count": 394,
+          "read_count": 772,
+          "read_growth_total": 7890000.0,
+          "active_days": 259
         }
       ],
       "hot_themes": [
@@ -785,22 +785,22 @@
         },
         {
           "name": "重生",
-          "count": 300,
+          "count": 296,
           "category_count": 18
         },
         {
           "name": "系统",
-          "count": 257,
+          "count": 259,
           "category_count": 15
         },
         {
           "name": "女配",
-          "count": 238,
+          "count": 237,
           "category_count": 16
         },
         {
           "name": "末世",
-          "count": 205,
+          "count": 203,
           "category_count": 11
         },
         {
@@ -815,17 +815,17 @@
         },
         {
           "name": "团宠",
-          "count": 126,
-          "category_count": 17
+          "count": 124,
+          "category_count": 18
         },
         {
           "name": "空间",
-          "count": 117,
+          "count": 118,
           "category_count": 11
         },
         {
           "name": "年代",
-          "count": 85,
+          "count": 86,
           "category_count": 7
         },
         {
@@ -835,18 +835,18 @@
         },
         {
           "name": "穿书",
-          "count": 80,
+          "count": 83,
           "category_count": 16
         },
         {
           "name": "双洁",
-          "count": 78,
+          "count": 82,
           "category_count": 15
         },
         {
-          "name": "逃荒",
+          "name": "强制爱",
           "count": 77,
-          "category_count": 4
+          "category_count": 15
         }
       ]
     }
